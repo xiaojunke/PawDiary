@@ -2,26 +2,242 @@
 <resources>
     <string name="app_name">PawDiary</string>
 
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_confirm">Confirm</string>
+    <string name="common_ok">Got it</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_note">Note (optional)</string>
+    <string name="placeholder_hint">Skeleton is ready</string>
+
     <!-- Bottom navigation -->
     <string name="tab_home">Home</string>
     <string name="tab_health">Health</string>
     <string name="tab_tools">Tools</string>
     <string name="tab_mine">Mine</string>
 
-    <!-- Placeholder pages (P0 skeleton) -->
-    <string name="home_title">Home</string>
-    <string name="home_placeholder">Pet cards · Today\'s care checklist</string>
-    <string name="health_title">Health</string>
-    <string name="health_placeholder">Reminders · Weight log</string>
-    <string name="tools_title">Tools</string>
-    <string name="tools_placeholder">Can I eat it? · Calm radio</string>
-    <string name="mine_title">Mine</string>
-    <string name="mine_placeholder">Sign in · Language · Theme · About</string>
-    <string name="placeholder_hint">Skeleton is ready; features arrive in phase P1</string>
-
-    <!-- Login placeholder -->
+    <!-- Sign in / Sign up -->
     <string name="login_title">Sign in / Sign up</string>
-    <string name="login_placeholder">Sign in with network first, local fallback</string>
-    <string name="open_login">Open sign-in page</string>
-    <string name="back">Back</string>
+    <string name="login_subtitle">Sign in to manage your pets</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_remember">Remember password</string>
+    <string name="login_button">Sign in</string>
+    <string name="login_go_register">No account? Sign up</string>
+    <string name="login_tip">Online sign-in uses the course API first; if the network fails it falls back to the local account.</string>
+    <string name="login_err_username_empty">Username cannot be empty</string>
+    <string name="login_err_password_empty">Password cannot be empty</string>
+    <string name="login_err_user_not_found">User does not exist</string>
+    <string name="login_err_wrong_password">Wrong password</string>
+    <string name="login_err_offline">Offline and no local account. Check network or sign up first.</string>
+    <string name="login_err_server">Server is having a moment. Try again later.</string>
+    <string name="register_title">Create local account</string>
+    <string name="register_subtitle">Accounts are stored on this device, so sign-in works offline</string>
+    <string name="register_button">Sign up</string>
+    <string name="register_err_taken">This username is already taken</string>
+    <string name="register_tip">You will be signed in automatically with the local channel.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hi, %1$s</string>
+    <string name="home_subtitle">Take good care of your floof today</string>
+    <string name="home_no_pet">No pet profile yet\nAdd your first pet to start</string>
+    <string name="home_add_pet">Add pet</string>
+    <string name="home_prev_pet">Previous pet</string>
+    <string name="home_next_pet">Next pet</string>
+    <string name="home_latest_weight">Latest weight %1$s kg</string>
+    <string name="home_care_title">Today\'s care</string>
+    <string name="home_care_feed">Feeding</string>
+    <string name="home_care_water">Fresh water</string>
+    <string name="home_care_litter">Litter / walk</string>
+    <string name="home_care_brush">Brushing</string>
+    <string name="home_care_progress">%1$d of %2$d done</string>
+    <string name="home_reminders_title">Upcoming reminders</string>
+    <string name="home_no_reminders">No active reminders</string>
+    <string name="home_quick_weight">Log weight</string>
+    <string name="home_quick_expense">Log expense</string>
+    <string name="home_quick_food">Can I eat it?</string>
+    <string name="home_quick_radio">Calm radio</string>
+
+    <!-- Pet edit -->
+    <string name="pet_edit_title">Edit pet</string>
+    <string name="pet_add_title">Add pet</string>
+    <string name="pet_name">Name</string>
+    <string name="pet_species">Species</string>
+    <string name="pet_species_cat">Cat</string>
+    <string name="pet_species_dog">Dog</string>
+    <string name="pet_species_other">Other</string>
+    <string name="pet_breed">Breed (optional)</string>
+    <string name="pet_gender">Gender</string>
+    <string name="pet_gender_unknown">Unknown</string>
+    <string name="pet_gender_male">Male</string>
+    <string name="pet_gender_female">Female</string>
+    <string name="pet_birthday">Birthday (yyyy-MM-dd, optional)</string>
+    <string name="pet_delete">Delete pet</string>
+    <string name="pet_delete_confirm_title">Delete pet</string>
+    <string name="pet_delete_confirm_text">This will remove the pet and all its care logs, reminders, weight and expense records. Continue?</string>
+    <string name="pet_pick_album">Pick from album</string>
+    <string name="pet_take_photo">Take photo</string>
+    <string name="pet_avatar_hint">Avatar is copied into app private storage and removed on uninstall</string>
+    <string name="pet_photo_cancelled">Photo not saved</string>
+    <string name="pet_camera_fallback">Camera unavailable, pick from album instead</string>
+    <string name="pet_error_name_empty">Name cannot be empty</string>
+    <string name="pet_error_birthday">Invalid birthday, e.g. 2019-05-01, and it cannot be in the future</string>
+    <string name="pet_age_lt_month">Under 1 month</string>
+    <string name="pet_age_months">%1$d mo</string>
+    <string name="pet_age_years_months">%1$d yr %2$d mo</string>
+
+    <!-- Health shell -->
+    <string name="health_title">Health</string>
+    <string name="health_no_pet">Add a pet on Home first, then record health data</string>
+    <string name="health_tab_reminder">Reminders</string>
+    <string name="health_tab_weight">Weight</string>
+    <string name="health_tab_expense">Expenses</string>
+    <string name="health_fab_reminder">New reminder</string>
+    <string name="health_fab_weight">Log weight</string>
+    <string name="health_fab_expense">Log expense</string>
+
+    <!-- Reminders -->
+    <string name="remind_type_vaccine">Vaccine</string>
+    <string name="remind_type_deworm">Deworm</string>
+    <string name="remind_type_other">Other</string>
+    <string name="remind_overdue_days">%1$d days overdue</string>
+    <string name="remind_due_today">Due today</string>
+    <string name="remind_due_in_days">In %1$d days</string>
+    <string name="remind_done">Done</string>
+    <string name="remind_disabled_label">Completed</string>
+    <string name="remind_empty">No reminders yet\nTap \"+\" at the bottom right to create one</string>
+    <string name="remind_edit_title">Edit reminder</string>
+    <string name="remind_add_title">New reminder</string>
+    <string name="remind_belong_pet">Pet: %1$s</string>
+    <string name="remind_type_label">Type</string>
+    <string name="remind_title_label">Title</string>
+    <string name="remind_date_label">Due date</string>
+    <string name="remind_time_label">Due time</string>
+    <string name="remind_repeat_label">Repeat</string>
+    <string name="remind_repeat_once">Once</string>
+    <string name="remind_repeat_7">7 days</string>
+    <string name="remind_repeat_30">30 days</string>
+    <string name="remind_repeat_90">90 days</string>
+    <string name="remind_repeat_365">365 days</string>
+    <string name="remind_repeat_hint">Once-only reminders are disabled after completion; repeating ones roll to the next cycle.</string>
+    <string name="remind_note_label">Note (optional)</string>
+    <string name="remind_enabled_label">Reminder enabled</string>
+    <string name="remind_delete">Delete reminder</string>
+    <string name="remind_delete_confirm_title">Delete reminder</string>
+    <string name="remind_delete_confirm_text">You will not receive notifications for this reminder anymore. Continue?</string>
+    <string name="remind_error_title">Title cannot be empty</string>
+    <string name="remind_error_date">Invalid due date, e.g. 2026-12-31</string>
+    <string name="remind_error_time">Invalid due time, e.g. 09:00</string>
+
+    <!-- Weight -->
+    <string name="weight_empty">No weight records yet\nTap \"+\" at the bottom right to add one</string>
+    <string name="weight_latest_value">Latest %1$s kg</string>
+    <string name="weight_delta">vs last %1$s kg</string>
+    <string name="weight_range">Range %1$s ~ %2$s kg</string>
+    <string name="weight_list_title">All records</string>
+    <string name="weight_add_title">Log weight</string>
+    <string name="weight_input_label">Weight (kg)</string>
+    <string name="weight_error">Enter a number between 0 and 200</string>
+
+    <!-- Expenses -->
+    <string name="expense_empty">No expense records yet\nTap \"+\" at the bottom right to add one</string>
+    <string name="expense_month_title">This month</string>
+    <string name="expense_list_title">All expenses</string>
+    <string name="expense_add_title">Log expense</string>
+    <string name="expense_amount_label">Amount (CNY)</string>
+    <string name="expense_category_label">Category</string>
+    <string name="expense_error">Enter an amount greater than 0</string>
+    <string name="expense_cat_food">Food &amp; treats</string>
+    <string name="expense_cat_medical">Medical</string>
+    <string name="expense_cat_supplies">Supplies &amp; toys</string>
+    <string name="expense_cat_grooming">Grooming</string>
+    <string name="expense_cat_other">Other</string>
+
+    <!-- Can I eat it -->
+    <string name="food_list_title">Can I eat it?</string>
+    <string name="food_search_hint">Search by Chinese or English name</string>
+    <string name="food_empty">Nothing found\nTry another keyword or category</string>
+    <string name="food_cat_all">All</string>
+    <string name="food_cat_fruit">Fruit</string>
+    <string name="food_cat_vegetable">Vegetable</string>
+    <string name="food_cat_meat">Meat &amp; egg</string>
+    <string name="food_cat_grain">Grain</string>
+    <string name="food_cat_nut">Nut</string>
+    <string name="food_cat_drink">Drink</string>
+    <string name="food_cat_snack">Snack</string>
+    <string name="food_cat_other">Other</string>
+    <string name="food_safety_forbidden">Forbidden</string>
+    <string name="food_safety_caution">Caution</string>
+    <string name="food_safety_safe">Safe</string>
+    <string name="food_detail_title">Food detail</string>
+    <string name="food_missing">Food record not found</string>
+    <string name="food_banner_forbidden">Forbidden: never feed this to your pet</string>
+    <string name="food_banner_caution">Caution: only small amounts or after proper preparation</string>
+    <string name="food_banner_safe">Safe: feed in small amounts after proper preparation</string>
+    <string name="food_section_summary">In one sentence</string>
+    <string name="food_section_detail">Risks and what to do</string>
+    <string name="food_disclaimer">For reference only. If your pet shows symptoms after eating something, contact a vet as soon as possible.</string>
+
+    <!-- Tools -->
+    <string name="tools_title">Tools</string>
+    <string name="tools_subtitle">Two little helpers for eating safely and sleeping soundly</string>
+    <string name="tools_food_title">Can I eat it?</string>
+    <string name="tools_food_desc">Cat and dog food safety lookup with search and categories</string>
+    <string name="tools_radio_title">Calm radio</string>
+    <string name="tools_radio_desc">Rain / waves / campfire / purr to ease alone time</string>
+    <string name="tools_radio_playing">Now playing: %1$s</string>
+    <string name="tools_radio_idle">Not playing</string>
+    <string name="tools_tip">Radio keeps playing in the background; pause or stop it from the notification.</string>
+
+    <!-- Calm radio -->
+    <string name="radio_title">Calm radio</string>
+    <string name="radio_status_playing">Playing</string>
+    <string name="radio_status_paused">Paused</string>
+    <string name="radio_action_play">Play</string>
+    <string name="radio_action_pause">Pause</string>
+    <string name="radio_action_stop">Stop</string>
+    <string name="radio_tracks_title">Tracks</string>
+    <string name="radio_current">Now playing</string>
+    <string name="radio_timer_title">Sleep timer</string>
+    <string name="radio_timer_off">Off</string>
+    <string name="radio_timer_15">15 min</string>
+    <string name="radio_timer_30">30 min</string>
+    <string name="radio_timer_60">60 min</string>
+    <string name="radio_timer_remaining">Pauses in %1$s</string>
+    <string name="radio_tip">White noise loops continuously across pages and lock screen; it pauses when headphones are unplugged.</string>
+    <string name="radio_track_rain">Rain</string>
+    <string name="radio_track_waves">Waves</string>
+    <string name="radio_track_fire">Campfire</string>
+    <string name="radio_track_snore">Purr</string>
+
+    <!-- Mine -->
+    <string name="mine_title">Mine</string>
+    <string name="mine_channel_network">Sign-in channel: Network</string>
+    <string name="mine_channel_local">Sign-in channel: Local</string>
+    <string name="mine_stat_pets">Pets</string>
+    <string name="mine_stat_records">Health records</string>
+    <string name="mine_settings_title">Settings</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_language_zh">简体中文</string>
+    <string name="setting_language_en">English</string>
+    <string name="setting_theme">Theme</string>
+    <string name="setting_theme_system">Follow system</string>
+    <string name="setting_theme_light">Light</string>
+    <string name="setting_theme_dark">Dark</string>
+    <string name="setting_about">About</string>
+    <string name="setting_logout">Sign out</string>
+    <string name="setting_logout_confirm">You will return to the sign-in page and reminders will be paused. Account data stays on this device. Continue?</string>
+    <string name="about_title">About PawDiary</string>
+    <string name="about_text">PawDiary v1.0\nA light health notebook for pet families.\n\nFeatures: pet profiles, daily care checklist, vaccine &amp; deworm reminders, weight curve, expense stats, food safety lookup, calm radio.\n\nAll data lives in local SQLite; sign-in tries the course API first and falls back to the local account offline.\n\nClass 6, Grade 2024, Group 1</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_reminder">Health reminders</string>
+    <string name="notif_channel_reminder_desc">Vaccine, deworm and other due-date reminders</string>
+    <string name="notif_channel_radio">Calm radio playback</string>
+    <string name="notif_channel_radio_desc">Ongoing notification while the radio is playing</string>
+    <string name="notif_reminder_content">%1$s · %2$s</string>
+    <string name="notif_radio_playing">Playing</string>
+    <string name="notif_radio_paused">Paused</string>
 </resources>

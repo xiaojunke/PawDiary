@@ -1,30 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
-                android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
-            </gradient>
-        </aapt:attr>
-    </path>
+    <!-- 毛球日记：奶油色爪印（肉垫 + 四个脚趾），全部落在 66dp 安全区内 -->
     <path
-        android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:fillColor="#FFF7EE"
+        android:pathData="M54,58 C49.8,55.2 43.2,56.6 40.6,62.2 C38.4,67 39.6,73.6 44.6,77.6 C47.4,79.9 50.8,82 54,82 C57.2,82 60.6,79.9 63.4,77.6 C68.4,73.6 69.6,67 67.4,62.2 C64.8,56.6 58.2,55.2 54,58 Z" />
+    <path
+        android:fillColor="#FFF7EE"
+        android:pathData="M40.50,45.81 C42.99,50.49 42.32,55.71 39.01,57.48 C35.69,59.24 30.99,56.87 28.50,52.19 C26.01,47.51 26.68,42.29 29.99,40.52 C33.31,38.76 38.01,41.13 40.50,45.81 Z" />
+    <path
+        android:fillColor="#FFF7EE"
+        android:pathData="M53.41,37.40 C54.30,42.97 51.91,47.97 48.10,48.57 C44.28,49.18 40.47,45.16 39.59,39.60 C38.70,34.03 41.09,29.03 44.90,28.43 C48.72,27.82 52.53,31.84 53.41,37.40 Z" />
+    <path
+        android:fillColor="#FFF7EE"
+        android:pathData="M68.41,39.60 C67.53,45.16 63.72,49.18 59.90,48.57 C56.09,47.97 53.70,42.97 54.59,37.40 C55.47,31.84 59.28,27.82 63.10,28.43 C66.91,29.03 69.30,34.03 68.41,39.60 Z" />
+    <path
+        android:fillColor="#FFF7EE"
+        android:pathData="M79.50,52.19 C77.01,56.87 72.31,59.24 68.99,57.48 C65.68,55.71 65.01,50.49 67.50,45.81 C69.99,41.13 74.69,38.76 78.01,40.52 C81.32,42.29 81.99,47.51 79.50,52.19 Z" />
 </vector>
