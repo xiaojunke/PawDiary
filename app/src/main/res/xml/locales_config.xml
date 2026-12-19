@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    本应用支持的语言列表。targetSdk 33 以上时，系统「设置 → 应用 → 本应用 → 语言」
+    会读取这个文件，允许用户只给本应用单独指定语言（不影响整机语言）。
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="zh" />
+    <locale android:name="en" />
+</locale-config>

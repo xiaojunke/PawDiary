@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">毛球日记</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_home">首页</string>
+    <string name="tab_health">健康</string>
+    <string name="tab_tools">工具</string>
+    <string name="tab_mine">我的</string>
+
+    <!-- 占位页（P0 骨架，P1 开发时替换） -->
+    <string name="home_title">首页</string>
+    <string name="home_placeholder">宠物卡片 · 今日护理打卡</string>
+    <string name="health_title">健康</string>
+    <string name="health_placeholder">提醒 · 体重记录</string>
+    <string name="tools_title">工具</string>
+    <string name="tools_placeholder">能不能吃 · 安抚电台</string>
+    <string name="mine_title">我的</string>
+    <string name="mine_placeholder">登录 · 语言 · 主题 · 关于</string>
+    <string name="placeholder_hint">页面骨架已就绪，功能在 P1 阶段由对应同学实现</string>
+
+    <!-- 登录占位页 -->
+    <string name="login_title">登录 / 注册</string>
+    <string name="login_placeholder">账号密码登录（网络优先，本地回退）</string>
+    <string name="open_login">打开登录页</string>
+    <string name="back">返回</string>
+</resources>

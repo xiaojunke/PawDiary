@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PawDiary</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_health">Health</string>
+    <string name="tab_tools">Tools</string>
+    <string name="tab_mine">Mine</string>
+
+    <!-- Placeholder pages (P0 skeleton) -->
+    <string name="home_title">Home</string>
+    <string name="home_placeholder">Pet cards · Today\'s care checklist</string>
+    <string name="health_title">Health</string>
+    <string name="health_placeholder">Reminders · Weight log</string>
+    <string name="tools_title">Tools</string>
+    <string name="tools_placeholder">Can I eat it? · Calm radio</string>
+    <string name="mine_title">Mine</string>
+    <string name="mine_placeholder">Sign in · Language · Theme · About</string>
+    <string name="placeholder_hint">Skeleton is ready; features arrive in phase P1</string>
+
+    <!-- Login placeholder -->
+    <string name="login_title">Sign in / Sign up</string>
+    <string name="login_placeholder">Sign in with network first, local fallback</string>
+    <string name="open_login">Open sign-in page</string>
+    <string name="back">Back</string>
+</resources>
