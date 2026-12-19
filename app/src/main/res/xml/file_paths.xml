@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider 可共享目录：只有 filesDir/avatars/ 下的头像文件会被暴露给系统相机写入，
+    拍照输出通过 content:// Uri 传递，Android 7+ 不能直接传 file:// 路径。
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path
+        name="avatars"
+        path="avatars/" />
+</paths>

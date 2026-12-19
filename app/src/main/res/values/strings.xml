@@ -2,26 +2,242 @@
 <resources>
     <string name="app_name">毛球日记</string>
 
+    <!-- 公共 -->
+    <string name="back">返回</string>
+    <string name="common_save">保存</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_confirm">确定</string>
+    <string name="common_ok">知道了</string>
+    <string name="common_delete">删除</string>
+    <string name="common_note">备注（可选）</string>
+    <string name="placeholder_hint">页面骨架已就绪</string>
+
     <!-- 底部导航 -->
     <string name="tab_home">首页</string>
     <string name="tab_health">健康</string>
     <string name="tab_tools">工具</string>
     <string name="tab_mine">我的</string>
 
-    <!-- 占位页（P0 骨架，P1 开发时替换） -->
-    <string name="home_title">首页</string>
-    <string name="home_placeholder">宠物卡片 · 今日护理打卡</string>
-    <string name="health_title">健康</string>
-    <string name="health_placeholder">提醒 · 体重记录</string>
-    <string name="tools_title">工具</string>
-    <string name="tools_placeholder">能不能吃 · 安抚电台</string>
-    <string name="mine_title">我的</string>
-    <string name="mine_placeholder">登录 · 语言 · 主题 · 关于</string>
-    <string name="placeholder_hint">页面骨架已就绪，功能在 P1 阶段由对应同学实现</string>
-
-    <!-- 登录占位页 -->
+    <!-- 登录 / 注册 -->
     <string name="login_title">登录 / 注册</string>
-    <string name="login_placeholder">账号密码登录（网络优先，本地回退）</string>
-    <string name="open_login">打开登录页</string>
-    <string name="back">返回</string>
+    <string name="login_subtitle">登录后管理你的毛球档案</string>
+    <string name="login_username">用户名</string>
+    <string name="login_password">密码</string>
+    <string name="login_remember">记住密码</string>
+    <string name="login_button">登 录</string>
+    <string name="login_go_register">还没有账号？去注册</string>
+    <string name="login_tip">联网时优先用课程接口验证，网络不可用或失败时自动回退到本地账号校验。</string>
+    <string name="login_err_username_empty">用户名不能为空</string>
+    <string name="login_err_password_empty">密码不能为空</string>
+    <string name="login_err_user_not_found">用户名不存在</string>
+    <string name="login_err_wrong_password">密码错误</string>
+    <string name="login_err_offline">离线且本地无此账号，请检查网络或先注册</string>
+    <string name="login_err_server">服务器开小差了，请稍后再试</string>
+    <string name="register_title">注册本地账号</string>
+    <string name="register_subtitle">注册只写本机数据库，断网也能用它登录</string>
+    <string name="register_button">注 册</string>
+    <string name="register_err_taken">这个用户名已经被注册了</string>
+    <string name="register_tip">注册成功会自动登录，通道记为“本地”。</string>
+
+    <!-- 首页 -->
+    <string name="home_greeting">你好，%1$s</string>
+    <string name="home_subtitle">今天也要好好照顾毛球呀</string>
+    <string name="home_no_pet">还没有宠物档案\n先添加第一只毛球吧</string>
+    <string name="home_add_pet">添加宠物</string>
+    <string name="home_prev_pet">上一只</string>
+    <string name="home_next_pet">下一只</string>
+    <string name="home_latest_weight">最新体重 %1$s kg</string>
+    <string name="home_care_title">今日护理</string>
+    <string name="home_care_feed">喂食</string>
+    <string name="home_care_water">换水</string>
+    <string name="home_care_litter">铲屎 / 遛狗</string>
+    <string name="home_care_brush">梳毛</string>
+    <string name="home_care_progress">已完成 %1$d / %2$d 项</string>
+    <string name="home_reminders_title">最近提醒</string>
+    <string name="home_no_reminders">暂时没有开启的提醒</string>
+    <string name="home_quick_weight">记体重</string>
+    <string name="home_quick_expense">记一笔</string>
+    <string name="home_quick_food">能不能吃</string>
+    <string name="home_quick_radio">安抚电台</string>
+
+    <!-- 宠物档案编辑 -->
+    <string name="pet_edit_title">编辑宠物</string>
+    <string name="pet_add_title">添加宠物</string>
+    <string name="pet_name">名字</string>
+    <string name="pet_species">种类</string>
+    <string name="pet_species_cat">猫</string>
+    <string name="pet_species_dog">狗</string>
+    <string name="pet_species_other">其他</string>
+    <string name="pet_breed">品种（可选）</string>
+    <string name="pet_gender">性别</string>
+    <string name="pet_gender_unknown">未知</string>
+    <string name="pet_gender_male">公</string>
+    <string name="pet_gender_female">母</string>
+    <string name="pet_birthday">生日（yyyy-MM-dd，可选）</string>
+    <string name="pet_delete">删除宠物</string>
+    <string name="pet_delete_confirm_title">删除宠物</string>
+    <string name="pet_delete_confirm_text">删除后这只宠物的护理打卡、提醒、体重与开销记录都会一起清空，确定删除吗？</string>
+    <string name="pet_pick_album">从相册选</string>
+    <string name="pet_take_photo">拍照</string>
+    <string name="pet_avatar_hint">头像会复制到应用私有目录，卸载后自动清理</string>
+    <string name="pet_photo_cancelled">没有保存照片</string>
+    <string name="pet_camera_fallback">相机不可用，改为从相册选择</string>
+    <string name="pet_error_name_empty">名字不能为空</string>
+    <string name="pet_error_birthday">生日格式不对，示例：2019-05-01，且不能晚于今天</string>
+    <string name="pet_age_lt_month">不到 1 个月</string>
+    <string name="pet_age_months">%1$d 个月</string>
+    <string name="pet_age_years_months">%1$d 岁 %2$d 个月</string>
+
+    <!-- 健康页外壳 -->
+    <string name="health_title">健康</string>
+    <string name="health_no_pet">先去首页添加宠物，再来记录健康数据</string>
+    <string name="health_tab_reminder">提醒</string>
+    <string name="health_tab_weight">体重</string>
+    <string name="health_tab_expense">开销</string>
+    <string name="health_fab_reminder">新增提醒</string>
+    <string name="health_fab_weight">记体重</string>
+    <string name="health_fab_expense">记一笔</string>
+
+    <!-- 提醒 -->
+    <string name="remind_type_vaccine">疫苗</string>
+    <string name="remind_type_deworm">驱虫</string>
+    <string name="remind_type_other">其他</string>
+    <string name="remind_overdue_days">已逾期 %1$d 天</string>
+    <string name="remind_due_today">今天到期</string>
+    <string name="remind_due_in_days">还有 %1$d 天</string>
+    <string name="remind_done">完成</string>
+    <string name="remind_disabled_label">已完成</string>
+    <string name="remind_empty">还没有提醒\n右下角 “+” 新建一条，到期会收到通知</string>
+    <string name="remind_edit_title">编辑提醒</string>
+    <string name="remind_add_title">新增提醒</string>
+    <string name="remind_belong_pet">所属宠物：%1$s</string>
+    <string name="remind_type_label">类型</string>
+    <string name="remind_title_label">标题</string>
+    <string name="remind_date_label">到期日期</string>
+    <string name="remind_time_label">到期时间</string>
+    <string name="remind_repeat_label">重复周期</string>
+    <string name="remind_repeat_once">一次</string>
+    <string name="remind_repeat_7">7 天</string>
+    <string name="remind_repeat_30">30 天</string>
+    <string name="remind_repeat_90">90 天</string>
+    <string name="remind_repeat_365">365 天</string>
+    <string name="remind_repeat_hint">选“一次”的提醒完成后自动停用；选重复周期的，完成后自动推到下一周期。</string>
+    <string name="remind_note_label">备注（可选）</string>
+    <string name="remind_enabled_label">启用提醒</string>
+    <string name="remind_delete">删除提醒</string>
+    <string name="remind_delete_confirm_title">删除提醒</string>
+    <string name="remind_delete_confirm_text">删除后不会再收到这条提醒的通知，确定删除吗？</string>
+    <string name="remind_error_title">标题不能为空</string>
+    <string name="remind_error_date">到期日期格式不对，示例：2026-12-31</string>
+    <string name="remind_error_time">到期时间格式不对，示例：09:00</string>
+
+    <!-- 体重 -->
+    <string name="weight_empty">还没有体重记录\n点右下角 “+” 记第一条</string>
+    <string name="weight_latest_value">最新体重 %1$s kg</string>
+    <string name="weight_delta">较上次 %1$s kg</string>
+    <string name="weight_range">区间 %1$s ~ %2$s kg</string>
+    <string name="weight_list_title">全部记录</string>
+    <string name="weight_add_title">记体重</string>
+    <string name="weight_input_label">体重（kg）</string>
+    <string name="weight_error">请输入 0 ~ 200 之间的数字</string>
+
+    <!-- 开销 -->
+    <string name="expense_empty">还没有开销记录\n点右下角 “+” 记一笔</string>
+    <string name="expense_month_title">本月开销</string>
+    <string name="expense_list_title">全部开销</string>
+    <string name="expense_add_title">记一笔</string>
+    <string name="expense_amount_label">金额（元）</string>
+    <string name="expense_category_label">分类</string>
+    <string name="expense_error">请输入大于 0 的金额</string>
+    <string name="expense_cat_food">主粮零食</string>
+    <string name="expense_cat_medical">医疗保健</string>
+    <string name="expense_cat_supplies">用品玩具</string>
+    <string name="expense_cat_grooming">洗护美容</string>
+    <string name="expense_cat_other">其他</string>
+
+    <!-- 能不能吃 -->
+    <string name="food_list_title">能不能吃</string>
+    <string name="food_search_hint">搜索食物名称或英文名</string>
+    <string name="food_empty">没有找到相关食物\n换个关键字或分类试试</string>
+    <string name="food_cat_all">全部</string>
+    <string name="food_cat_fruit">水果</string>
+    <string name="food_cat_vegetable">蔬菜</string>
+    <string name="food_cat_meat">肉蛋</string>
+    <string name="food_cat_grain">谷物</string>
+    <string name="food_cat_nut">坚果</string>
+    <string name="food_cat_drink">饮品</string>
+    <string name="food_cat_snack">零食</string>
+    <string name="food_cat_other">其他</string>
+    <string name="food_safety_forbidden">禁食</string>
+    <string name="food_safety_caution">慎食</string>
+    <string name="food_safety_safe">安全</string>
+    <string name="food_detail_title">食物详情</string>
+    <string name="food_missing">没有找到这条食物记录</string>
+    <string name="food_banner_forbidden">禁食：任何情况下都不要喂</string>
+    <string name="food_banner_caution">慎食：少量或特定处理后才可尝试</string>
+    <string name="food_banner_safe">安全：按建议处理后可少量喂食</string>
+    <string name="food_section_summary">一句话结论</string>
+    <string name="food_section_detail">风险说明与处理建议</string>
+    <string name="food_disclaimer">以上内容仅供参考；宠物误食后如有异常，请尽快联系兽医。</string>
+
+    <!-- 工具页 -->
+    <string name="tools_title">工具</string>
+    <string name="tools_subtitle">两个养宠小工具：吃得安心，睡得踏实</string>
+    <string name="tools_food_title">能不能吃</string>
+    <string name="tools_food_desc">猫狗常见食物安全查询，支持搜索与分类</string>
+    <string name="tools_radio_title">安抚电台</string>
+    <string name="tools_radio_desc">雨声 / 海浪 / 篝火 / 呼噜，独处不焦虑</string>
+    <string name="tools_radio_playing">正在播放：%1$s</string>
+    <string name="tools_radio_idle">未播放</string>
+    <string name="tools_tip">电台在后台也会继续播放，通知栏可暂停或关闭。</string>
+
+    <!-- 安抚电台 -->
+    <string name="radio_title">安抚电台</string>
+    <string name="radio_status_playing">正在播放</string>
+    <string name="radio_status_paused">已暂停</string>
+    <string name="radio_action_play">播放</string>
+    <string name="radio_action_pause">暂停</string>
+    <string name="radio_action_stop">关闭</string>
+    <string name="radio_tracks_title">音轨</string>
+    <string name="radio_current">当前播放</string>
+    <string name="radio_timer_title">定时关闭</string>
+    <string name="radio_timer_off">不定时</string>
+    <string name="radio_timer_15">15 分钟</string>
+    <string name="radio_timer_30">30 分钟</string>
+    <string name="radio_timer_60">60 分钟</string>
+    <string name="radio_timer_remaining">还剩 %1$s 自动暂停</string>
+    <string name="radio_tip">白噪音会循环播放，切到其他页面或锁屏也不会停；拔出耳机自动暂停。</string>
+    <string name="radio_track_rain">雨声</string>
+    <string name="radio_track_waves">海浪</string>
+    <string name="radio_track_fire">篝火</string>
+    <string name="radio_track_snore">呼噜</string>
+
+    <!-- 我的 -->
+    <string name="mine_title">我的</string>
+    <string name="mine_channel_network">登录通道：网络</string>
+    <string name="mine_channel_local">登录通道：本地</string>
+    <string name="mine_stat_pets">宠物</string>
+    <string name="mine_stat_records">健康记录</string>
+    <string name="mine_settings_title">设置</string>
+    <string name="setting_language">语言</string>
+    <string name="setting_language_zh">简体中文</string>
+    <string name="setting_language_en">English</string>
+    <string name="setting_theme">主题</string>
+    <string name="setting_theme_system">跟随系统</string>
+    <string name="setting_theme_light">浅色</string>
+    <string name="setting_theme_dark">深色</string>
+    <string name="setting_about">关于</string>
+    <string name="setting_logout">退出登录</string>
+    <string name="setting_logout_confirm">退出后会回到登录页，提醒将暂停，账号数据仍保留在本机，确定退出吗？</string>
+    <string name="about_title">关于毛球日记</string>
+    <string name="about_text">毛球日记（PawDiary）v1.0\n给养宠家庭用的轻量健康小本。\n\n功能：宠物档案、今日护理打卡、疫苗驱虫提醒、体重曲线、开销统计、能不能吃查询、安抚电台。\n\n数据全部保存在本机 SQLite，登录优先走课程接口、断网自动回退本地账号。\n\n2024 级 6 班 第 1 组</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel_reminder">健康提醒</string>
+    <string name="notif_channel_reminder_desc">疫苗、驱虫等到期提醒</string>
+    <string name="notif_channel_radio">安抚电台播放</string>
+    <string name="notif_channel_radio_desc">电台播放时的常驻通知</string>
+    <string name="notif_reminder_content">%1$s · %2$s</string>
+    <string name="notif_radio_playing">正在播放</string>
+    <string name="notif_radio_paused">已暂停</string>
 </resources>
